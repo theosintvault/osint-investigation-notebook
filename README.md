@@ -1,18 +1,11 @@
 # OSINT Investigation Notebook
 
-A local Python utility for extracting common entities and organizing notes from investigative text.
+The Python implementation is in `investigation_notebook.py`. Phone extraction retains complete matched numbers instead of returning only the optional capture group.
 
-## Run
+## Requirements
 
-```sh
-python investigation_notebook.py process-text notes.txt
-```
+Python 3.10 or later. The Multi-Search Launcher also requires `aiohttp` (`python -m pip install aiohttp`).
 
-The entity extractor returns names, email addresses, phone numbers, domains, URLs, IP addresses, and social handles found in the supplied text.
+## Source
 
-## Tests
-
-```sh
-python -m pip install pytest
-pytest
-```
+The implementation is in the Python module at the repository root. Import the module to use its class API, or run the documented CLI commands where provided.
