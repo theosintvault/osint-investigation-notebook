@@ -1,15 +1,18 @@
-# Investigation Notebook
+# OSINT Investigation Notebook
 
-A local-first, browser-native logbook for real-time investigative tracking and evidence persistence.
+A local Python utility for extracting common entities and organizing notes from investigative text.
 
-[Launch Notebook](https://theosintvault.io)
+## Run
 
-## Core Capabilities
-* Relational Logging: Maintain a chronological sequence of subject pivots and lead developments.
-* Evidence Persistence: Integrated local storage for source URLs and cryptographic hashes.
-* OpSec-Centric: Zero-transmission architecture ensures all investigative data remains within the local environment.
+```sh
+python investigation_notebook.py process-text notes.txt
+```
 
-## Technical Specifications
-* Environment: Chromium-based browser (Recommended)
-* Storage Schema: IndexedDB / LocalStorage
-* Connectivity: 100% Offline-capable
+The entity extractor returns names, email addresses, phone numbers, domains, URLs, IP addresses, and social handles found in the supplied text.
+
+## Tests
+
+```sh
+python -m pip install pytest
+pytest
+```
