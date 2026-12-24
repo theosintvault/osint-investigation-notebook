@@ -4,7 +4,7 @@ The Python implementation is in `investigation_notebook.py`. Phone extraction re
 
 ## Requirements
 
-Python 3.10 or later. The Multi-Search Launcher also requires `aiohttp` (`python -m pip install aiohttp`).
+Python 3.10 or later.
 
 ## Source
 
