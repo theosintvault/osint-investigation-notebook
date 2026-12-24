@@ -1,0 +1,34 @@
+name: Feature request
+description: Suggest a concrete addition or change to osint-investigation-notebook.
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: input
+    id: area
+    attributes:
+      label: Tool or area
+      description: "Where should this change go?"
+      placeholder: "case notes, entities, or reports"
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem to solve
+      description: "What is difficult or missing in the current workflow?"
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change
+      description: "Describe the behavior you want."
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: Example
+      description: "A sample input, output, or use case."
+    validations:
+      required: false
