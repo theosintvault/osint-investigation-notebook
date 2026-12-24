@@ -1,0 +1,34 @@
+name: Bug report
+description: Report a reproducible problem in osint-investigation-notebook.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: input
+    id: location
+    attributes:
+      label: Tool or file
+      description: "Where did it happen?"
+      placeholder: "note, entity, or timeline workflow"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: "What did you do, in order?"
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected and actual result
+      description: "What should happen, and what happened instead?"
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: "Browser, OS, Python version, or relevant setup."
+    validations:
+      required: false
