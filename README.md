@@ -1,17 +1,8 @@
 # OSINT Investigation Notebook
 
-A Python utility that extracts identifiers, dates, financial references, and address references from text files.
+This Python utility extracts information from text. It looks for identifiers, dates, financial references, and address references, then returns structured data.
 
-## Input and output
-
-- **Input:** Text supplied to `process_text()`, or a local text file passed to the command line.
-- **Output:** Structured data containing extracted entities, date references, financial markers, property references, and duplicate checks. Export is available as JSON or plain text.
-
-## Privacy and storage
-
-This repository contains Python code, not the browser application. The CLI reads the input file from the local filesystem and prints the result to the terminal. The code does not make network requests or use browser storage. It does not upload case data.
-
-The `process_document()` method currently returns a pending status. PDF, DOCX, DOC, and RTF extraction is not implemented.
+Pass text to `process_text()` or give the CLI a local text file. Results can be exported as JSON or plain text.
 
 ## Run
 
@@ -19,7 +10,7 @@ The `process_document()` method currently returns a pending status. PDF, DOCX, D
 python investigation_notebook.py process-text path/to/notes.txt
 ```
 
-Use the class directly to process text and export structured notes:
+Use the Python class directly:
 
 ```python
 from investigation_notebook import InvestigationNotebook
@@ -29,16 +20,16 @@ case = notebook.process_text("Contact: analyst@example.com. Event date: 2026-01-
 print(notebook.export_structured_notes(case, "json"))
 ```
 
-## What is in this repo
+## File handling
 
-- `.env.example`, `.gitattributes`, `.gitignore`: repository settings.
-- `.github/ISSUE_TEMPLATE/`: bug and feature request forms.
-- `.github/workflows/ci.yml`: test workflow.
-- `LICENSE`: license.
-- `README.md`: project instructions.
-- `SECURITY.md`: security reporting instructions.
-- `investigation_notebook.py`: Python extraction and export code.
-- `pyproject.toml`: package and pytest configuration.
-- `tests/test_smoke.py`: smoke test for phone extraction.
+The CLI reads the input file from the local filesystem and prints results to the terminal. It does not make network requests or upload case data.
 
-Live site: https://theosintvault.io
+The `process_document()` method is not implemented. PDF, DOCX, DOC, and RTF extraction are not available in this Python module.
+
+The browser-based Investigation Notebook at https://theosintvault.io/investigation-notebook is a separate application. This repository contains the Python utility, not that application's frontend.
+
+## Tests
+
+```sh
+pytest
+```
